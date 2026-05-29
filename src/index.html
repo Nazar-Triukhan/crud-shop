@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+
+    <button class="btnAdd">добавити товар</button>
+    <ul class="list">
+
+    </ul>
+
+
+    <div class="back">
+        <div class="modal">
+            <span class="close-modal">x</span>
+            <form class="form">
+      <label>зображення <input type="text" id="image" placeholder="image" required></label>
+      <label>заголовок <input type="text" id="title" placeholder="title" required></label>
+      <label>ціна <input type="number" id="price" placeholder="price" required></label>
+      <label>категорія <input type="text" id="categoria"  placeholder="categoria"></label>
+      <label>Записаний: <input type="checkbox" id="isEnrolled"></label>
+
+      <button type="submit">Додати товар</button>
+
+            </form>
+        </div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

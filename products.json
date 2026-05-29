@@ -1,0 +1,45 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "iPhone 15",
+      "price": 42000,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569",
+      "category": "smartphone",
+      "inStock": true
+    },
+    {
+      "id": "2",
+      "title": "MacBook Air M2",
+      "price": 52000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTVpj_fOXUawhYBk7IuOdN3F2Wv3O5_dbomw&s",
+      "category": "laptop",
+      "inStock": true
+    },
+    {
+      "id": "3",
+      "title": "AirPods Pro",
+      "price": 10500,
+      "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46",
+      "category": "headphones",
+      "inStock": false
+    },
+    {
+      "id": "4",
+      "title": "PlayStation 5",
+      "price": 26000,
+      "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db",
+      "category": "console",
+      "inStock": true
+    },
+    {
+      "image": "wt",
+      "title": "2345",
+      "price": "2534",
+      "category": "2354",
+      "inStock": false,
+      "id": "UC8Sh1FC7F8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
